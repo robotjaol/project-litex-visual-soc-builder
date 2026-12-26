@@ -1,0 +1,6 @@
+{
+  "name": "LiteX Visual SoC Builder",
+  "description": "Browser-based visual System-on-Chip architecture designer and LiteX configuration builder targeting the Sipeed Tang Nano 9K (Gowin GW1NR-9C) FPGA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
