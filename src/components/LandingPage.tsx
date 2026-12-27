@@ -31,9 +31,17 @@ export function LandingPage({ onEnterBuilder }: { onEnterBuilder: () => void }) 
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-6">
           <a
             href="#top"
-            className="text-base font-bold tracking-tight text-foreground whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-2.5 text-base font-bold tracking-tight text-foreground whitespace-nowrap shrink-0"
           >
-            LiteX SoC Studio
+            <img
+              src="/favicon.svg"
+              alt=""
+              width={24}
+              height={24}
+              className="h-6 w-6 shrink-0 rounded-[6px]"
+              aria-hidden="true"
+            />
+            <span>LiteX SoC Studio</span>
           </a>
           <nav
             aria-label="Primary navigation"

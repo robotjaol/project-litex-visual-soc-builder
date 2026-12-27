@@ -56,10 +56,18 @@ export function TopToolbar({
           <button
             type="button"
             onClick={() => dispatch({ type: 'SET_MODE', mode: 'landing' })}
-            className="px-1.5 text-sm font-semibold tracking-tight text-foreground hover:text-primary transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="inline-flex items-center gap-2 px-1.5 text-sm font-semibold tracking-tight text-foreground hover:text-primary transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             title="Return to overview"
           >
-            LiteX Studio
+            <img
+              src="/favicon.svg"
+              alt=""
+              width={20}
+              height={20}
+              className="h-5 w-5 shrink-0 rounded-[5px]"
+              aria-hidden="true"
+            />
+            <span>LiteX Studio</span>
           </button>
           <span className="text-border select-none" aria-hidden="true">/</span>
           <button
